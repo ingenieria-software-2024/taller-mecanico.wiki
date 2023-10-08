@@ -12,3 +12,24 @@ La aplicación para poder reunirnos con el equipo y comenzar las sesiones de des
 
 ## Herramientas
 Con la ayuda de la Stack Overflow, ChatGPT y diferentes videos de YouTube (aparte de nuestro propio conocimiento adquirido) pudimos solucionar problemas y darnos ideas para aplicar al proyecto. Dentro del mismo proyecto, en cada archivo, estará comentada la expliacion de que realiza cada uno de los métodos.
+
+## Composicion del Proyecto
+En este practico, al migrar a Springboot, 
+
+
+## Patrones de Diseño/Arquitectónicos Aplicados
+- GRASP
+- REST
+- MVC
+- DTO
+- Cliente-Servidor
+- Inyección de Dependencias
+
+## Explicación de Decisiones Arquitectónicas
+### MVC (Model-View-Controller)
+Mantuvimos el orden del proyecto separando controladores, entidades y vistas
+
+
+
+
+
