@@ -27,7 +27,11 @@ En este practico, al migrar a Springboot,
 
 ## Explicación de Decisiones Arquitectónicas
 ### MVC (Model-View-Controller)
-Mantuvimos el orden del proyecto separando controladores, entidades y vistas
+### DTO (Data-Transfer-Object)
+### GRASP
+### REST (Representational State Transfer)
+### Cliente-Servidor
+### Inyección de dependencias
 
 
 
