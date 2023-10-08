@@ -1,0 +1,14 @@
+# Proyecto
+## Equipo
+- [MAZA BIANCHI, Lucas](https://github.com/punteroo)
+- [MAIRONE, Nicolas Nahuel](https://github.com/NicolasMairone)
+- [MARTINI, Leopoldo](https://github.com/yukaleo14)
+- [PEDRAZA, Santiago](https://github.com/SantiagoPedraza)
+- [PALACIOS, Lucas](https://github.com/LucasEP20)
+- [SERNIOTTI, Guido](https://github.com/guidoserniotti)
+
+## Comunicación
+La aplicación para poder reunirnos con el equipo y comenzar las sesiones de desarrollo fue [Discord](https://discord.com) y para poder organizar y compartir el proyecto utilizamos la aplicación de **GitHub** (dentro de esta misma organización).
+
+## Herramientas
+Con la ayuda de la Stack Overflow, ChatGPT y diferentes videos de YouTube (aparte de nuestro propio conocimiento adquirido) pudimos solucionar problemas y darnos ideas para aplicar al proyecto. Dentro del mismo proyecto, en cada archivo, estará comentada la expliacion de que realiza cada uno de los métodos.
