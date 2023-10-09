@@ -1,4 +1,4 @@
-# Taller Mecánicio - Práctico II
+# Taller Mecánico - Práctico II
 ## Prefacio
 Esta wiki sirve como una guía sobre el objetivo y alcance principal de esta aplicación, como también una descripción extensa sobre todo lo que influye sobre el funcionamiento de la misma y su confección.
 
