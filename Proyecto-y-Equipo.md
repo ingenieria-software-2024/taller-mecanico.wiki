@@ -1,16 +1,25 @@
-# Proyecto
-## Equipo
-- [MAZA BIANCHI, Lucas](https://github.com/punteroo)
-- [MAIRONE, Nicolas Nahuel](https://github.com/NicolasMairone)
-- [MARTINI, Leopoldo](https://github.com/yukaleo14)
-- [PEDRAZA, Santiago](https://github.com/SantiagoPedraza)
-- [PALACIOS, Lucas](https://github.com/LucasEP20)
-- [SERNIOTTI, Guido](https://github.com/guidoserniotti)
-
 ## Comunicación
-La aplicación para poder reunirnos con el equipo y comenzar las sesiones de desarrollo fue [Discord](https://discord.com) y para poder organizar y compartir el proyecto utilizamos la aplicación de **GitHub** (dentro de esta misma organización).
+La aplicación para poder reunirnos con el equipo y comenzar las sesiones de desarrollo fue [Discord](https://discord.com) y para poder organizar y compartir el proyecto utilizamos la aplicación de **GitHub** (dentro de esta misma organización). Aun así, se estableció el **trabajo asíncrono** para la compleción del proyecto; todo avance realizado pudo o no haberse realizado en individual sin el requisito de una reunión sincrónica.
 
 Nos administramos y delegamos las tareas utilizando **Trello** como plataforma de Scrum. Se puede visualizar nuestro progreso y división de tareas [en este link](https://trello.com/b/ZO4qBGwJ).
+
+## Lineamientos
+Como equipo de desarrollo de software, realizamos una división de roles por elección de integrante como también establecer reglas que mantuvieran el orden, trazabilidad y consistencia del proyecto completo hasta lograr un prototipo funcional digno de entrega.
+Los roles establecidos a la fecha son:
+- **Project Manager**: [MAZA BIANCHI, Lucas](https://github.com/punteroo)
+- **Backend Developers**: [MARTINI, Leopoldo](https://github.com/yukaleo14), [PALACIOS, Lucas](https://github.com/LucasEP20), [SERNIOTTI, Guido](https://github.com/guidoserniotti)
+- **Frontend Developers**: [MAIRONE, Nicolas Nahuel](https://github.com/NicolasMairone), [PEDRAZA, Santiago](https://github.com/SantiagoPedraza)
+
+Cabe destacar que estos roles **no son estáticos** y cada integrante es libre de divagar hacia la orientación que desee en el transcurso de desarrollo del proyecto.
+
+Las reglas establecidas sobre el proyecto, principalmente el repositorio, garantizan ciertos aspectos de calidad que previenen el desorden y destrucción de cambios o conflictividades. Estos lineamientos son los siguientes:
+- Únicamente se pueden hacer modificaciones en la branch `dev`. Tanto `master` como `canary` son branches **protegidas** de índole productiva y pre-productiva respectivamente.
+- Los mensajes de commit deben ser **concisos** y **contextualizados**; se debe intentar lo mejor para separar el contexto de cada commit al realizar cambios en torno a una tarea o funcionalidad, con tal de mantener un historial de commits limpios, fácilmente legible y trackeable y por demás de todo **ordenado**.
+- Antes de realizar pushes sobre `dev`, asegurarse de comentar lo más importante de la funcionalidad integrada.
+- Al momento de pushear, se comunicará al resto del equipo la acción para que todos **pulleen** los cambios pertinentes y evitar conflictos entre remoto y local.
+- Es **obligatorio** que al menos 3 integrantes revisen una pull request para transacciones entre `dev` -> `canary`, y todos los integrantes deben aprobar una pull request desde `canary` -> `master` (producción). Ejemplo de esto se puede visualizar en [la PR **#2** del prototipo 1](https://github.com/Programacion-Avanzada-2023/taller-mecanico/pull/2) como también en [la PR **#3** de la versión productiva](https://github.com/Programacion-Avanzada-2023/taller-mecanico/pull/3).
+- Respetar el uso de Maven y Spring como tecnologías principales del proyecto.
+- Respetar decisiones arquitectónicas establecidas por el equipo completo al momento de integrar funcionalidades.
 
 ## Herramientas
 Utilizamos demasiado los **JavaDocs** de referencia para [**Jakarta**](https://javadoc.io/doc/jakarta.persistence/jakarta.persistence-api/latest/jakarta.persistence/jakarta/persistence/package-summary.html), [**Jackson**](https://javadoc.io/doc/com.fasterxml.jackson.core/jackson-databind/latest/index.html) y [**Springboot**](https://docs.spring.io/spring-framework/docs/current/javadoc-api/) con tal de adaptar decoradores y hacer uso de funcionalidad máxima del framework con tal de entregar un software de calidad. Hemos incluso desarrollado nuestros propios decoradores para algunas funcionalidades, como lo es [la validación y conversión de números de teléfono en formato estándar **E.164**](https://github.com/Programacion-Avanzada-2023/taller-mecanico/tree/master/src/main/java/com/progavanzada/taller/mecanico/entities/pipes).
