@@ -13,7 +13,7 @@ La aplicación para poder reunirnos con el equipo y comenzar las sesiones de des
 Nos administramos y delegamos las tareas utilizando **Trello** como plataforma de Scrum. Se puede visualizar nuestro progreso y división de tareas [en este link](https://trello.com/b/ZO4qBGwJ).
 
 ## Herramientas
-Utilizamos demasiado los **JavaDocs** de referencia para **Jakarta**, **Jackson** y **Springboot** con tal de adaptar decoradores y hacer uso de funcionalidad máxima del framework con tal de entregar un software de calidad. Hemos incluso desarrollado nuestros propios decoradores para algunas funcionalidades, como lo es [la validación y conversión de números de teléfono en formato estándar **E.164**](https://github.com/Programacion-Avanzada-2023/taller-mecanico/tree/master/src/main/java/com/progavanzada/taller/mecanico/entities/pipes).
+Utilizamos demasiado los **JavaDocs** de referencia para [**Jakarta**](https://javadoc.io/doc/jakarta.persistence/jakarta.persistence-api/latest/jakarta.persistence/jakarta/persistence/package-summary.html), [**Jackson**](https://javadoc.io/doc/com.fasterxml.jackson.core/jackson-databind/latest/index.html) y [**Springboot**](https://docs.spring.io/spring-framework/docs/current/javadoc-api/) con tal de adaptar decoradores y hacer uso de funcionalidad máxima del framework con tal de entregar un software de calidad. Hemos incluso desarrollado nuestros propios decoradores para algunas funcionalidades, como lo es [la validación y conversión de números de teléfono en formato estándar **E.164**](https://github.com/Programacion-Avanzada-2023/taller-mecanico/tree/master/src/main/java/com/progavanzada/taller/mecanico/entities/pipes).
 
 Con la ayuda de Stack Overflow, AI LLMs y diferentes videos de YouTube (aparte de nuestro propio conocimiento adquirido) pudimos solucionar problemas y darnos ideas para aplicar al proyecto. Dentro del mismo proyecto, en cada archivo, estará comentada la expliacion de que realiza cada uno de los métodos.
 
@@ -62,6 +62,6 @@ El 3 tier denota los 3 rangos del estilo aplicado a nuestra solución:
 3. [Rango de Persistencia](https://github.com/Programacion-Avanzada-2023/taller-mecanico/tree/master/src/main/java/com/progavanzada/taller/mecanico/entities)
 
 ### DI (Dependency Injection)
-El framework de **Spring** ofrece directo de la caja un factory de **dependencias**. Mediante el uso de `@Autowired` inyectamos servicios y repositorios sobre distintas secciones del código con la finalidad de incorporar interfaces y exponer funcionalidad requerida para ciertos aspectos funcionales del sistema.
+El framework de **Spring** ofrece directo de la caja un factory de **dependencias**, algo a lo que spring llama `Bean`s. Mediante el uso de `@Autowired` inyectamos servicios y repositorios sobre distintas secciones del código con la finalidad de incorporar interfaces y exponer funcionalidad requerida para ciertos aspectos funcionales del sistema.
 
 Spring también soporta inyección sobre constructores, pero optamos por un approach con el uso de decoradores para mayor legibilidad y entendimiento del proceso a nivel clase.
