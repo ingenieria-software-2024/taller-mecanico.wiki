@@ -5,6 +5,11 @@ El proyecto del taller mecánico supone las funcionalidades requeridas para admi
 - Administrar los precios de los servicios ofertados e impuestos por marcas de automóvil.
 - _Facturación_ de órdenes confirmadas y pendientes de trabajo, con detalle minucioso.
 
+# API
+El proyecto funciona gracias a su **API RESTful HTTP**. Exponemos **controladores** que siguen el [manifesto REST](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) como parte estructural para el nombrado de rutas, métodos HTTP permitidos y demás cuestiones que definen a la API en su totalidad.
+
+Además, el proyecto hace uso de la [configuración de CORS (Cross-Origin Resource Sharing)](https://github.com/Programacion-Avanzada-2023/taller-mecanico/blob/dev/src/main/java/com/progavanzada/taller/mecanico/WebConfig.java) para permitir el consumo correcto por parte de clientes (frontend) al momento de realizar acciones.
+
 # Composición del Proyecto
 El proyecto fue realizado puramente en el framework **Springboot**, un framework de Java 18 que nos expone funcionalidad de tipo **MVC** a través de **inyección de dependencias** para componer proyectos RESTful, web services o servicios basados en tecnología web.
 
