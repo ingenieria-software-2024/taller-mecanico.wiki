@@ -10,6 +10,9 @@ Nuestro resultado ante este análisis califica en una **B**, siendo compuesto ma
 
 ![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/a87cd38e-8749-4c44-9d13-3ccd1bfb3883)
 ![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/b11fdbcc-758c-4aba-91ad-238430b101a5)
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/3985a653-075e-4875-8249-33712c60feef)
+
+Los problemas calificados como `Medium` están solamente en el README.md, archivo exclusivamente de metadatos y para nada funcional.
 
 ## Análisis Runtime
 Consiste en conocer los consumos del aplicativo backend en hardware mientras se ejecuta con normalidad, con la finalidad de medir máximos consumos e identificar picos de consumo ante ciertos estímulos o percatar del consumo en stand-by.
