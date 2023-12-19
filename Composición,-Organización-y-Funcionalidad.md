@@ -25,3 +25,18 @@ Cada entidad se puede eliminar de forma **lógica**, controlado por la propiedad
 | `Reserva` | Representa una reunión futura entre un técnico y un cliente de forma presencial. | <ul><li>Las reservas no pueden solapar entre sí para un técnico específico (un técnico no puede tener una reserva con cualquier cliente si ya existe una para ese horario estipulado).</li><li>Las fechas de inicio y fin de la reunión deben ser futuras.</li><li>Debe existir un cliente y un técnico asociado a la reserva.</li></ul> |
 | `Servicio` | Representa un servicio ofertado por el taller mecánico, con un costo unitario por realización. | Únicamente de entidad. |
 | `Técnico` | Representa a un técnico del local, capaz de utilizar el sistema. | <ul><li>Debe existir una persona asociada al técnico.</li></ul> |
+
+### Validadores Personalizados
+A lo largo del proyecto, hemos implementado validaciones para garantizar la integridad de la información registrada. Para ello, hemos realizado validaciones personalizadas utilizando herramientas del framework **Springboot**. Algunas de ellas son:
+- [Expresiones regulares que validan inputs textuales del usuario.](https://github.com/Programacion-Avanzada-2023/taller-mecanico/blob/dev/src/main/java/com/progavanzada/taller/mecanico/entities/objects/RegExPatterns.java)
+- [Constraint de validación para garantizar el DNI único de una persona cuando se busca crear una nueva](https://github.com/Programacion-Avanzada-2023/taller-mecanico/blob/dev/src/main/java/com/progavanzada/taller/mecanico/entities/pipes/UniquePersonaValidator.java)
+- [Constraint de validación para garantizar números telefónicos con prefijo argentino y su posterior conversión al formato estándar E.164](https://github.com/Programacion-Avanzada-2023/taller-mecanico/blob/dev/src/main/java/com/progavanzada/taller/mecanico/entities/pipes/PhoneNumberValidator.java)
+
+Estos validadores son utilizados en los **controladores del proyecto**, haciendo uso del decorador `@Valid` provisto por Springboot para validar **DTOs** en las peticiones HTTP a los mismos.
+
+## M-V-C
+La visualización del patrón **Model-View-Controller** en este proyecto se puede ver mediante los [servicios](https://github.com/Programacion-Avanzada-2023/taller-mecanico/tree/dev/src/main/java/com/progavanzada/taller/mecanico/services), [controladores](https://github.com/Programacion-Avanzada-2023/taller-mecanico/tree/dev/src/main/java/com/progavanzada/taller/mecanico/controller) y [repositorios](https://github.com/Programacion-Avanzada-2023/taller-mecanico/tree/dev/src/main/java/com/progavanzada/taller/mecanico/repositories). Cada uno de ellos interactuan a través de los lineamientos del patrón para exponer una API RESTful consumida por el proyecto frontend.
+
+## RESTful
+Todos los **Data Transfer Object** (objetos que garantizan stateless) utilizados por el proyecto [se encuentran aquí](https://github.com/Programacion-Avanzada-2023/taller-mecanico/tree/dev/src/main/java/com/progavanzada/taller/mecanico/controller/dto).
+
