@@ -24,6 +24,10 @@ En stand-by, nuestro proyecto ha llegado a consumir hasta 52Mb de memoria en hea
 Al enviar peticiones REST en masa, notamos el siguiente incremento.
 ![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/90a95879-19d5-4e8e-911f-4975633a9b62)
 
-La cantidad de clases ha aumentado en 145, posiblemente por la inyección de dependencias haciendo su trabajo de instanciamiento. El uso de CPU e hilos virtuales se mantuvo, mientras que el consumo de RAM llegó hasta los 72Mb.
+La cantidad de clases ha aumentado en 145, posiblemente por la inyección de dependencias haciendo su trabajo de instanciamiento. El uso de CPU e hilos virtuales se mantuvo, mientras que el consumo de RAM llegó hasta los 72Mb (recordar que esto es RAM del heap y no la memoria virtual total del stack).
 
 El sistema es eficiente, dentro de lo que ofrece tiende a mantenerse en un muy bajo consumo y hace buen uso de la caché para prevenir la sobrecarga de clases y conexiones para recuperar información.
+
+En cuestiones de RAM que no pertenezca al heap, tenemos un consumo de hasta 120 Mb en total, lo que consideramos es bastante eficiente en su uso incluso bajo la carga de búsqueda de datos a través del controlador.
+
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/d08fe713-ff9d-41de-b75f-f6c78338f5d2)
