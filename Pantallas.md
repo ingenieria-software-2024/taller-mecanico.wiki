@@ -19,7 +19,11 @@ Los ABMs son interfaces de **a**gregado, **b**orrado y **m**odificación de las 
 ![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/52af5e2e-82e6-4ae3-acd9-76b79f4068a8)
 
 ## Servicios del Taller
-![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/b4a460c3-37a4-4a0c-8173-0b98f8f20d31)
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/61d97307-354a-445f-b96c-23515da9c672)
+
+### Recuperación de Servicios Eliminados
+Opcionalmente, el técnico o usuario del software puede visualizar los servicios eliminados para poder recuperarlos posteriormente.
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/e7adafc4-40a7-40da-8f45-ea0836bb1937)
 
 ## Órdenes de Trabajo
 ![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/59755b34-952d-4c50-b176-21e7933ba744)
