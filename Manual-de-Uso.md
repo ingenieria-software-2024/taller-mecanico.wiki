@@ -10,3 +10,9 @@ Podrá eliminar las que considere sin violentar la integridad del resto del soft
 
 # Estadísticas
 El software ofrece una estadística de los servicios más consumidos por los clientes en base a las órdenes de trabajo que generan los técnicos. Uno puede filtrar la estadística de **Tendencias** por técnico o por un rango de fechas, lo que afectará a la gráfica de torta que se visualiza en la esquina derecha.
+
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/8e6b58de-8426-4853-9f9e-9f1e9349c067)
+
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/9cd01234-04ed-4b89-a901-32574e647bad)
+
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/5bdc1cd8-c455-4f66-a468-755eb3495fb9)
