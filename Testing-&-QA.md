@@ -17,4 +17,13 @@ Los problemas calificados como `Medium` están solamente en el README.md, archiv
 ## Análisis Runtime
 Consiste en conocer los consumos del aplicativo backend en hardware mientras se ejecuta con normalidad, con la finalidad de medir máximos consumos e identificar picos de consumo ante ciertos estímulos o percatar del consumo en stand-by.
 
-**TODO**: Se publicará el análisis de ejecución una vez finalizado el proyecto.
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/2842a839-73cd-46e5-9fac-2bfb04b5a9fe)
+
+En stand-by, nuestro proyecto ha llegado a consumir hasta 52Mb de memoria en heap, 0.2% de uso de CPU (con hasta 34 hilos virtuales, no de procesador) y un total de 15.800 clases.
+
+Al enviar peticiones REST en masa, notamos el siguiente incremento.
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/90a95879-19d5-4e8e-911f-4975633a9b62)
+
+La cantidad de clases ha aumentado en 145, posiblemente por la inyección de dependencias haciendo su trabajo de instanciamiento. El uso de CPU e hilos virtuales se mantuvo, mientras que el consumo de RAM llegó hasta los 72Mb.
+
+El sistema es eficiente, dentro de lo que ofrece tiende a mantenerse en un muy bajo consumo y hace buen uso de la caché para prevenir la sobrecarga de clases y conexiones para recuperar información.
