@@ -8,7 +8,7 @@ Como equipo de desarrollo de software, realizamos una división de roles por ele
 Los roles establecidos a la fecha son:
 - **Project Manager**: [MAZA BIANCHI, Lucas](https://github.com/punteroo)
 - **Backend Developers**: [MARTINI, Leopoldo](https://github.com/yukaleo14), [PALACIOS, Lucas](https://github.com/LucasEP20), [SERNIOTTI, Guido](https://github.com/guidoserniotti)
-- **Frontend Developers**: [MAIRONE, Nicolas Nahuel](https://github.com/NicolasMairone), [PEDRAZA, Santiago](https://github.com/SantiagoPedraza)
+- **Frontend Developers**: [MAIRONE, Nicolas Nahuel](https://github.com/NicolasMairone), [PEDRAZA, Santiago](https://github.com/SantiagoPedraza), [IBARRA, Alvaro Fidel](https://github.com/Ibarra1812)
 
 Cabe destacar que estos roles **no son estáticos** y cada integrante es libre de divagar hacia la orientación que desee en el transcurso de desarrollo del proyecto.
 
