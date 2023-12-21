@@ -1,7 +1,7 @@
 # Página Frontal (Home)
 Podrá visualizar un carrousel de imágenes representativas del taller, en conjunto a una estadística general sobre los servicios ofertados en el software.
 
-![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/f67106b4-1989-4fa8-8139-67a901c3ad6b)
+![image](https://github.com/Programacion-Avanzada-2023/taller-mecanico/assets/20078247/8f30fca0-723c-4699-b567-bf9fe42ad3fc)
 
 # ABMs
 Los ABMs son interfaces de **a**gregado, **b**orrado y **m**odificación de las entidades del dominio. Nuestro proyecto ofrece un total de **7** pantallas de ABM, con sus respectivas visualizaciones.
